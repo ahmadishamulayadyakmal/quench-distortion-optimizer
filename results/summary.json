@@ -1,0 +1,226 @@
+{
+  "baseline": {
+    "C_wt_pct": 0.4,
+    "bath_C": 20.0,
+    "core_rate_700_500_C_s": 15.2452,
+    "distortion_mm": 0.380217,
+    "h_W_m2K": 10000.0,
+    "half_thickness_mm": 25.0,
+    "hardness_HV": 419.8046,
+    "mean_martensite_fraction": 0.819998,
+    "mean_retained_fraction": 0.028645,
+    "name": "h10000_bath20_C0.40wt",
+    "pareto": false,
+    "thermal_bow_mm": 0.345966,
+    "transformation_bow_mm": 0.034251
+  },
+  "delta_vs_baseline": {
+    "distortion_mm": -0.102333,
+    "distortion_pct": -26.914,
+    "hardness_HV": -23.0176,
+    "hardness_pct": -5.483
+  },
+  "grid": {
+    "C_wt_pct": [
+      0.3,
+      0.4,
+      0.5
+    ],
+    "bath_C": [
+      20.0,
+      40.0,
+      60.0,
+      80.0
+    ],
+    "h_W_m2K": [
+      1000.0,
+      3000.0,
+      6000.0,
+      10000.0,
+      18000.0
+    ],
+    "n_designs": 60
+  },
+  "knee_point": {
+    "C_wt_pct": 0.5,
+    "bath_C": 20.0,
+    "core_rate_700_500_C_s": 9.0587,
+    "distortion_mm": 0.277884,
+    "h_W_m2K": 3000.0,
+    "half_thickness_mm": 25.0,
+    "hardness_HV": 396.787,
+    "mean_martensite_fraction": 0.551033,
+    "mean_retained_fraction": 0.03735,
+    "name": "h3000_bath20_C0.50wt",
+    "pareto": true,
+    "thermal_bow_mm": 0.20921,
+    "transformation_bow_mm": 0.068674
+  },
+  "limitations": [
+    "Thermal bow and transformation-strain bow are proxies; no stress, plasticity or damage field is solved.",
+    "Hardness mixture and JMAK calibration are illustrative, not fitted to measured data.",
+    "No claim of reproducing the external 0.5 mm plant result.",
+    "OAT sensitivity is association only, not SHAP or causal attribution."
+  ],
+  "oat_sensitivity_elasticity": {
+    "C_wt_pct": {
+      "distortion_mm_elasticity": -0.006039753996176718,
+      "hardness_HV_elasticity": 0.6258979163187267,
+      "relative_input_change": 0.10000000000000009
+    },
+    "bath_C": {
+      "distortion_mm_elasticity": -0.010570621554070759,
+      "hardness_HV_elasticity": -0.00823240465685229,
+      "relative_input_change": 0.1
+    },
+    "h_W_m2K": {
+      "distortion_mm_elasticity": 0.22153996195474507,
+      "hardness_HV_elasticity": 0.05538214637332915,
+      "relative_input_change": 0.1
+    }
+  },
+  "pareto_front": [
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 80.0,
+      "distortion_mm": 0.099838,
+      "h_W_m2K": 1000.0,
+      "hardness_HV": 208.3173
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 60.0,
+      "distortion_mm": 0.104949,
+      "h_W_m2K": 1000.0,
+      "hardness_HV": 209.9852
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 40.0,
+      "distortion_mm": 0.110631,
+      "h_W_m2K": 1000.0,
+      "hardness_HV": 212.0788
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 20.0,
+      "distortion_mm": 0.116587,
+      "h_W_m2K": 1000.0,
+      "hardness_HV": 214.6078
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 80.0,
+      "distortion_mm": 0.265372,
+      "h_W_m2K": 3000.0,
+      "hardness_HV": 366.9795
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 60.0,
+      "distortion_mm": 0.270271,
+      "h_W_m2K": 3000.0,
+      "hardness_HV": 377.7589
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 40.0,
+      "distortion_mm": 0.274423,
+      "h_W_m2K": 3000.0,
+      "hardness_HV": 387.6696
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 20.0,
+      "distortion_mm": 0.277884,
+      "h_W_m2K": 3000.0,
+      "hardness_HV": 396.787
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 80.0,
+      "distortion_mm": 0.317853,
+      "h_W_m2K": 6000.0,
+      "hardness_HV": 438.2539
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 60.0,
+      "distortion_mm": 0.323877,
+      "h_W_m2K": 6000.0,
+      "hardness_HV": 447.1733
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 40.0,
+      "distortion_mm": 0.329421,
+      "h_W_m2K": 6000.0,
+      "hardness_HV": 455.3187
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 20.0,
+      "distortion_mm": 0.335056,
+      "h_W_m2K": 6000.0,
+      "hardness_HV": 462.2957
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 80.0,
+      "distortion_mm": 0.358112,
+      "h_W_m2K": 10000.0,
+      "hardness_HV": 462.4891
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 60.0,
+      "distortion_mm": 0.365354,
+      "h_W_m2K": 10000.0,
+      "hardness_HV": 470.8183
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 40.0,
+      "distortion_mm": 0.372667,
+      "h_W_m2K": 10000.0,
+      "hardness_HV": 478.0398
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 20.0,
+      "distortion_mm": 0.379551,
+      "h_W_m2K": 10000.0,
+      "hardness_HV": 484.0944
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 60.0,
+      "distortion_mm": 0.407854,
+      "h_W_m2K": 18000.0,
+      "hardness_HV": 484.3171
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 40.0,
+      "distortion_mm": 0.416486,
+      "h_W_m2K": 18000.0,
+      "hardness_HV": 491.0062
+    },
+    {
+      "C_wt_pct": 0.5,
+      "bath_C": 20.0,
+      "distortion_mm": 0.425216,
+      "h_W_m2K": 18000.0,
+      "hardness_HV": 496.6175
+    }
+  ],
+  "pareto_front_size": 19,
+  "units": {
+    "C": "wt%",
+    "bath": "degC",
+    "distortion": "mm over 100 mm gauge length (surrogate proxy)",
+    "h": "W/m2/K",
+    "half_thickness": "mm",
+    "hardness": "HV (volume-average, surrogate mixture)"
+  }
+}

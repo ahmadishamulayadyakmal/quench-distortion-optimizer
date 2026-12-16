@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/steel-process-simulation/tree/main/quench
+
 # Quench distortion and cracking of large forgings (C10)
 
 ## Industrial problem
